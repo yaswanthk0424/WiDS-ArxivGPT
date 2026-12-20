@@ -34,9 +34,9 @@ Understand what an embedding is, why similar meanings end up close together, and
 6. **Sentence embeddings library**: Sentence-Transformers quickstart — https://www.sbert.net/docs/quickstart.html
 
 ### Dataset
-arXiv metadata (titles + abstracts) on Kaggle — https://www.kaggle.com/datasets/Cornell-University/arxiv
-Use a **subset of 20,000 abstracts** this week; we will scale up to ~100k later.
+arXiv metadata (titles + abstracts) on Kaggle: https://www.kaggle.com/datasets/Cornell-University/arxiv
 
+**Ready-made 20k subset (use this one):** https://drive.google.com/file/d/1CQ8O755USMaFfMq4i1X9OOCUsjhqW5U7/view?usp=sharing
 ### Assignment
 In a Colab notebook:
 1. Load 20k arXiv abstracts (title + abstract + category).
